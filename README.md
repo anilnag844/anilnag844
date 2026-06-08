@@ -1,6 +1,6 @@
 # Hi, I'm Anil 👋
 
-**Senior SDET & QA AI/ML Architect** · Las Vegas, NV
+**Senior SDET & QA AI/ML Architect** · Las Vegas, NV  
 Principal QE Architect @ MGM Resorts (via Wipro) · 12+ years in test automation & intelligent QE platforms
 
 ---
@@ -15,23 +15,77 @@ Principal QE Architect @ MGM Resorts (via Wipro) · 12+ years in test automation
 
 ### 🛠 Stack
 
-`Playwright` `TypeScript` `Node.js` `AWS Bedrock` `Claude AI` `MCP Servers` `Cline`
-`GitHub Actions` `Docker` `Jenkins` `Postman` `K6` `Appium` `Flutter`
+**AI / ML**  
+`AWS Bedrock` `Claude AI` `MCP Servers` `Cline` `GitHub Copilot` `Prompt Engineering` `AI-DLC`
 
----
+**Automation**  
+`Playwright` `TypeScript` `Node.js` `Selenium` `Appium` `Testim` `Cucumber BDD` `TestNG`
 
-### 📌 Featured
+**Languages**  
+`TypeScript` `JavaScript (ES6+)` `Java` `Python`
 
-- 🔗 [Portfolio](https://anilnag844.github.io) — SDET · QA AI/ML Architect · Principal QE
-- 💼 [LinkedIn](https://linkedin.com/in/anilkumarnag)
+**API & Performance**  
+`REST Assured` `Axios` `Postman` `K6` `GraphQL` `Newman` `OAuth 2.0`
+
+**CI/CD & DevOps**  
+`GitHub Actions` `Jenkins` `Docker` `GitLab CI` `CircleCI` `Azure DevOps`
+
+**Databases & Mobile**  
+`MongoDB` `PostgreSQL` `MySQL` `SQL Server` `Flutter (iOS/Android)`
 
 ---
 
 ### 📈 At a glance
 
-- 18 digital product teams served with AI-driven QE platform
-- 30–40% lifecycle efficiency gain via AI-DLC processes
-- 20% coverage improvement · 10% higher defect detection · 30% faster TTM
+| Metric | Result |
+|--------|--------|
+| Digital product teams served | **18** |
+| Lifecycle efficiency gain | **30–40%** via AI-DLC |
+| Test coverage improvement | **+20%** |
+| Defect detection increase | **+10%** |
+| Time-to-market improvement | **30% faster** |
+| QE engineers led | **15–20 across 15 Agile teams** |
+
+---
+
+### 🏆 Awards & Recognition
+
+- 🥇 **Best Delivery Champion 2025** · Wipro — AI/ML testing transformation at MGM Resorts
+- 🤝 **Habit Flagbearer: Being Responsive 2023** · Wipro — team collaboration
+- ⭐ **Above & Beyond Award 2022** · Wipro — exceptional automation contributions
+- 🎯 **Outstanding Performance Award 2019** · Quest Diagnostics — quality leadership
+
+---
+
+### 📜 Certifications
+
+- **GitHub Copilot L3** · Wipro AI Academy · 2025
+- **GitHub Copilot L2** · Wipro AI Academy · 2025
+- **ACE Foundation Architect** · Wipro · 2024
+- **ISTQB Certified Tester** · Foundation Level
+- **Testim Fundamentals** · Tricentis
+
+---
+
+### 📌 Featured
+
+- 🌐 [Portfolio](https://anilnag844.github.io) — SDET · QA AI/ML Architect · Principal QE
+- 💼 [LinkedIn](https://linkedin.com/in/anilkumarnag)
+- 📄 [Resume](https://anilnag844.github.io/resume.pdf)
+
+---
+
+### ✍️ Writing
+
+- [Scaling AI-Driven Test Automation Across 18 Product Teams](https://www.linkedin.com/in/anilkumarnag/) — AWS Bedrock + Claude + MCP at scale
+- [Playwright + TypeScript at Scale: Architecture Decisions That Matter](https://www.linkedin.com/in/anilkumarnag/) — multi-layer POM frameworks
+- [From Manual to AI-DLC: Transforming the QE Lifecycle with Generative AI](https://www.linkedin.com/in/anilkumarnag/) — end-to-end AI-driven quality
+
+---
+
+### 📫 Reach me
+
+[anilnag844@gmail.com](mailto:anilnag844@gmail.com) · [Portfolio](https://anilnag844.github.io) · [LinkedIn](https://linkedin.com/in/anilkumarnag)
 
 ---
 
