@@ -1,6 +1,6 @@
 # Hi, I'm Anil 👋
 
-**Senior SDET & QA AI/ML Architect** · Las Vegas, NV  
+**Senior SDET & QA AI/ML Architect** · Las Vegas, NV · Open to remote roles (US)  
 Principal QE Architect @ MGM Resorts (via Wipro) · 12+ years in test automation & intelligent QE platforms
 
 ---
@@ -69,17 +69,20 @@ Principal QE Architect @ MGM Resorts (via Wipro) · 12+ years in test automation
 
 ### 📌 Featured
 
+- 🧪 [playwright-ai-demo](https://github.com/anilnag844/playwright-ai-demo) — public demo of my Playwright + TypeScript framework architecture (POM, fixtures, shared API client, AI-assisted test generation, GitHub Actions CI)
 - 🌐 [Portfolio](https://anilnag844.github.io) — SDET · QA AI/ML Architect · Principal QE
 - 💼 [LinkedIn](https://linkedin.com/in/anilkumarnag)
 - 📄 [Resume](https://anilnag844.github.io/resume.pdf)
 
 ---
 
-### ✍️ Writing
+### ✍️ Writing (in progress)
 
-- [Scaling AI-Driven Test Automation Across 18 Product Teams](https://www.linkedin.com/in/anilkumarnag/) — AWS Bedrock + Claude + MCP at scale
-- [Playwright + TypeScript at Scale: Architecture Decisions That Matter](https://www.linkedin.com/in/anilkumarnag/) — multi-layer POM frameworks
-- [From Manual to AI-DLC: Transforming the QE Lifecycle with Generative AI](https://www.linkedin.com/in/anilkumarnag/) — end-to-end AI-driven quality
+Upcoming posts — they'll land on [LinkedIn](https://www.linkedin.com/in/anilkumarnag/) first:
+
+- **Scaling AI-Driven Test Automation Across 18 Product Teams** — AWS Bedrock + Claude + MCP at scale
+- **Playwright + TypeScript at Scale: Architecture Decisions That Matter** — multi-layer POM frameworks
+- **From Manual to AI-DLC: Transforming the QE Lifecycle with Generative AI** — end-to-end AI-driven quality
 
 ---
 
@@ -89,4 +92,4 @@ Principal QE Architect @ MGM Resorts (via Wipro) · 12+ years in test automation
 
 ---
 
-*Open to **SDET**, **QA AI/ML Architect**, and **QE platform leadership** roles.*
+*Open to **remote (US)** SDET, QA AI/ML Architect, and QE platform leadership roles.*
