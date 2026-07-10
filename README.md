@@ -1,7 +1,7 @@
 # Hi, I'm Anil 👋
 
 **Senior SDET & QA AI/ML Architect** · Las Vegas, NV · Open to remote roles (US)  
-Principal QE Architect @ MGM Resorts (via Wipro) · 12+ years in test automation & intelligent QE platforms
+Principal QE Architect @ Wipro · 12+ years in test automation & intelligent QE platforms
 
 ---
 
@@ -39,18 +39,18 @@ Principal QE Architect @ MGM Resorts (via Wipro) · 12+ years in test automation
 
 | Metric | Result |
 |--------|--------|
-| Digital product teams served | **18** |
+| Digital product teams served | **9** |
 | Lifecycle efficiency gain | **30–40%** via AI-DLC |
 | Test coverage improvement | **+20%** |
 | Defect detection increase | **+10%** |
 | Time-to-market improvement | **30% faster** |
-| QE engineers led | **15–20 across 15 Agile teams** |
+| QE engineers led | **15–20 across all 9 Agile teams** |
 
 ---
 
 ### 🏆 Awards & Recognition
 
-- 🥇 **Best Delivery Champion 2025** · Wipro — AI/ML testing transformation at MGM Resorts
+- 🥇 **Best Delivery Champion 2025** · Wipro — AI/ML testing transformation at a Fortune 500 hospitality & gaming enterprise
 - 🤝 **Habit Flagbearer: Being Responsive 2023** · Wipro — team collaboration
 - ⭐ **Above & Beyond Award 2022** · Wipro — exceptional automation contributions
 - 🎯 **Outstanding Performance Award 2019** · Quest Diagnostics — quality leadership
@@ -70,6 +70,8 @@ Principal QE Architect @ MGM Resorts (via Wipro) · 12+ years in test automation
 ### 📌 Featured
 
 - 🧪 [playwright-ai-demo](https://github.com/anilnag844/playwright-ai-demo) — public demo of my Playwright + TypeScript framework architecture (POM, fixtures, shared API client, AI-assisted test generation, GitHub Actions CI)
+- ☕ [selenium-java-framework](https://github.com/anilnag844/selenium-java-framework) — Selenium + Java + TestNG framework demo (POM, driver factory, REST Assured API layer, GitHub Actions CI)
+- ⚡ [K6Load](https://github.com/anilnag844/K6Load) — K6 performance testing framework covering API load/stress/spike/soak and browser Web Vitals
 - 🌐 [Portfolio](https://anilnag844.github.io) — SDET · QA AI/ML Architect · Principal QE
 - 💼 [LinkedIn](https://linkedin.com/in/anilkumarnag)
 - 📄 [Resume](https://anilnag844.github.io/resume.pdf)
@@ -80,7 +82,7 @@ Principal QE Architect @ MGM Resorts (via Wipro) · 12+ years in test automation
 
 Upcoming posts — they'll land on [LinkedIn](https://www.linkedin.com/in/anilkumarnag/) first:
 
-- **Scaling AI-Driven Test Automation Across 18 Product Teams** — AWS Bedrock + Claude + MCP at scale
+- **Scaling AI-Driven Test Automation Across 9 Product Teams** — AWS Bedrock + Claude + MCP at scale
 - **Playwright + TypeScript at Scale: Architecture Decisions That Matter** — multi-layer POM frameworks
 - **From Manual to AI-DLC: Transforming the QE Lifecycle with Generative AI** — end-to-end AI-driven quality
 
